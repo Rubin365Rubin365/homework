@@ -58,3 +58,17 @@
 	height: 10px;
 	background-color: #070847;
 }
+
+@media (max-width: 1200px) {
+	.header__logo {
+		margin-left: -20px;
+		margin-right: 200px;
+	}
+}
+
+@media (max-width: 992px) {
+	.header__logo {
+		margin-left: -40px;
+		margin-right: 100px;
+	}
+}

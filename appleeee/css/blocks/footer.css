@@ -1,3 +1,7 @@
+.footer {
+	margin-top: auto;
+}
+
 .container {
 	max-width: 100%;
 }
@@ -37,12 +41,20 @@
 
 .titles {
 	margin-left: 241px;
+	margin-right: 73px;
 	display: flex;
 	justify-content: center;
 }
 
-.footer__start {
+.footer__end {
 	display: flex;
+	align-items: flex-start;
+	gap: 40px;
+	width: 100%;
+}
+
+.footer__text:nth-child(3) {
+	margin-left: auto;
 }
 
 .footer__title-1 {
@@ -53,6 +65,22 @@
 	font-size: 22px;
 	line-height: 125%;
 	color: #000;
+}
+
+.footer__item {
+	font-family: Inter, sans-serif;
+	width: fit-content;
+	margin-bottom: 15px;
+	margin-top: 19px;
+	font-weight: 400;
+	font-size: 18px;
+	line-height: 120%;
+	color: #000;
+	transition: color 0.15s;
+}
+
+.footer__item:hover {
+	color: #3596ed;
 }
 
 .footer__title-2 {
@@ -82,4 +110,98 @@
 	font-size: 22px;
 	line-height: 125%;
 	color: #000;
+}
+
+.footer__border {
+	margin-top: 64px;
+	border: 2px solid #dce5e2;
+	width: 100%;
+}
+
+.footer__finish {
+	margin-left: 73px;
+	margin-top: 52px;
+	margin-bottom: 4px;
+	display: flex;
+	align-items: center;
+}
+
+.footer__paragraph-end {
+	margin-bottom: 1.5px;
+	margin-left: 3px;
+}
+
+.footer__arrow-finish {
+	background-image: url(../../icons/arrow__finish.svg);
+	display: inline-block;
+	width: 21px;
+	height: 18px;
+	margin-left: 2px;
+}
+
+@media (max-width: 1200px) {
+	.footer__title-1 {
+		margin-right: 20px;
+	}
+	.footer__title-2 {
+		margin-right: 35px;
+	}
+	.footer__title-3 {
+		margin-right: 50px;
+	}
+	.footer__title-4 {
+		margin-right: 70px;
+	}
+	.footer__link {
+		margin-left: 50px;
+	}
+	.footer__paragraph {
+		margin-left: 50px;
+	}
+	.footer__finish {
+		margin-left: 50px;
+	}
+	.footer__container {
+		height: 100%;
+	}
+}
+
+@media (max-width: 992px) {
+	.footer__paragraph {
+		max-width: 180px;
+	}
+	.footer__title-1 {
+		margin-top: -126px;
+	}
+	.footer__title-2 {
+		margin-top: -126px;
+	}
+	.footer__title-3 {
+		margin-top: -126px;
+	}
+	.footer__title-4 {
+		margin-top: -126px;
+	}
+	.footer__link {
+		margin-left: 30px;
+	}
+	.footer__paragraph {
+		margin-left: 31px;
+	}
+	.footer__finish {
+		margin-left: 30px;
+	}
+	.footer__container {
+		height: 100%;
+	}
+}
+
+@media (max-width: 768px) {
+	.footer__end {
+		flex-direction: column;
+	}
+
+	.footer__text:nth-child(3) {
+		margin-left: 0;
+	}
 }
