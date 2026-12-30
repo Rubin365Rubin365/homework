@@ -20,6 +20,14 @@
 	height: 378px;
 }
 
+.footer__company {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 40px;
+	margin-top: 29px;
+}
+
 .footer__link {
 	justify-content: center;
 	display: flex;
@@ -48,8 +56,6 @@
 }
 
 .titles {
-	margin-left: 241px;
-	margin-right: 73px;
 	display: flex;
 	justify-content: center;
 }
@@ -136,18 +142,6 @@
 @media (max-width: 992px) {
 	.footer__paragraph {
 		max-width: 180px;
-	}
-	.footer__title-1 {
-		margin-top: -126px;
-	}
-	.footer__title-2 {
-		margin-top: -126px;
-	}
-	.footer__title-3 {
-		margin-top: -126px;
-	}
-	.footer__title-4 {
-		margin-top: -126px;
 	}
 	.footer__link {
 		margin-left: 30px;
