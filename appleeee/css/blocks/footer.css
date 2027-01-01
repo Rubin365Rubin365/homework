@@ -22,10 +22,10 @@
 
 .footer__company {
 	display: flex;
-	justify-content: center;
-	align-items: center;
+	justify-content: space-between;
+	align-items: flex-start;
 	gap: 40px;
-	margin-top: 29px;
+	padding: 55px 73px 0 0;
 }
 
 .footer__link {
@@ -33,7 +33,6 @@
 	display: flex;
 	align-items: center;
 	margin-left: 73px;
-	margin-top: 55px;
 	content: "";
 	background-image: url(../../icons/footer__icon.svg);
 	width: 181px;
@@ -158,6 +157,9 @@
 }
 
 @media (max-width: 768px) {
+	.footer__company {
+		flex-direction: column;
+	}
 	.footer__end {
 		flex-direction: column;
 	}
